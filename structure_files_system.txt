@@ -1,0 +1,29 @@
+Grk-ukr-app/
+├── public/
+│   ├── index.html
+│   ├── manifest.json
+│   └── favicon.ico
+├── src/
+│   ├── components/
+│   │   ├── NavigationBar.js
+│   │   └── MainPage.js
+│   ├── App.js
+│   ├── index.js
+│   └── styles/
+│       └── App.css
+├── translations/
+│   ├── utt/
+│   │   ├── GEN/
+│   │   │   └── chapter1.json
+│   ├── umt/
+│   │   ├── GEN/
+│   │   │   └── chapter1.json
+├── dictionaries/
+│   └── strong.json
+├── comments/
+│   ├── GEN/
+│   │   └── chapter1_comments.json
+├── .gitignore
+├── package.json
+├── netlify.toml
+└── README.md
