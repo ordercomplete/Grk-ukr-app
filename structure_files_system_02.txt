@@ -1,0 +1,30 @@
+Grk-ukr-app/
+├── public/
+│   ├── index.html
+│   ├── manifest.json
+│   ├── favicon.ico
+│   └── papyrus-bg.jpg  (для фону)
+├── src/
+│   ├── components/
+│   │   ├── NavigationBar.js  (рядок навігації)
+│   │   ├── TranslationSelector.js  (вибір перекладів)
+│   │   ├── BookSelector.js  (вибір книг у перекладі)
+│   │   └── MainPage.js
+│   ├── App.js
+│   ├── index.js
+│   └── styles/
+│       ├── App.css
+│       ├── NavigationBar.css
+│       ├── TranslationSelector.css
+│       └── BookSelector.css
+├── translations/
+│   ├── utt/
+│   │   ├── GEN/
+│   │   │   └── chapter1.json
+│   │   ├── MAT/
+│   │   │   └── chapter1.json
+├── core.json  (метадані книг, розділів)
+├── .gitignore
+├── package.json
+├── netlify.toml
+└── README.md
